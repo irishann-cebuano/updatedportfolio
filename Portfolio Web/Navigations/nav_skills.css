@@ -1,0 +1,332 @@
+*{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            background: linear-gradient(90deg,#0d47a1 0%, #000000 100%);
+            min-height:100vh;
+            font-family:Arial, Helvetica, sans-serif;
+            overflow-x:hidden;
+        }
+
+        /* NAVIGATION */
+
+        .navbar{
+            width:90%;
+            margin:25px auto;
+            padding:20px 40px;
+            border:1px solid rgba(0,234,255,0.4);
+            border-radius:60px;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            background:rgba(10,15,40,0.4);
+            backdrop-filter: blur(12px);
+            box-shadow:0 0 20px rgba(0,234,255,0.15);
+        }
+
+        .logo{
+            font-size:40px;
+            color:#00eaff;
+            font-weight:bold;
+            text-shadow:0 0 12px #00eaff;
+        }
+
+        .nav-links{
+            display:flex;
+            gap:50px;
+            list-style:none;
+        }
+
+        .nav-links a{
+            text-decoration:none;
+            color:white;
+            font-size:22px;
+            position:relative;
+            transition:0.3s;
+        }
+
+        .nav-links a::after{
+            content:'';
+            position:absolute;
+            left:0;
+            bottom:-8px;
+            width:0%;
+            height:3px;
+            background:#00eaff;
+            transition:0.3s;
+        }
+
+        .nav-links a:hover{
+            color:#00eaff;
+        }
+
+        .nav-links a:hover::after{
+            width:100%;
+        }
+
+        .moon{
+            width:55px;
+            height:55px;
+            border-radius:50%;
+            border:1px solid #00eaff;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            color:white;
+            cursor:pointer;
+            transition:0.3s;
+        }
+
+        .moon:hover{
+            box-shadow:0 0 20px #00eaff;
+        }
+
+         .main{
+      width:90%;
+      margin:auto;
+      margin-top:60px;
+    }
+
+    .title{
+      text-align:center;
+      font-size:30px;
+      font-weight:bold;
+      margin-bottom:15px;
+      text-shadow:0 0 18px #00eaff;
+      color: white;
+    }
+
+    .title span{
+      color:#00eaff;
+    }
+
+    .line{
+      width: 150px;
+      height:4px;
+      margin:15px auto 50px;
+      background:#00eaff;
+      border-radius:20px;
+      box-shadow:0 0 15px #00eaff;
+    }
+
+    /* SKILLS CARDS */
+
+    .skills-container{
+      display:flex;
+      justify-content:center;
+      flex-wrap:wrap;
+      gap:28px;
+      margin-bottom:70px;
+    }
+
+    .skill-card{
+      width: 140px;
+      height:160px;
+      background:rgba(10,20,40,0.5);
+      border:1px solid rgba(0,234,255,0.25);
+      border-radius:25px;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      transition:0.35s ease;
+      position:relative;
+      overflow:hidden;
+      cursor:pointer;
+    }
+
+    .skill-card::before{
+      content:'';
+      position:absolute;
+      inset:0;
+      background:linear-gradient(
+      145deg,
+      rgba(0,234,255,0.1),
+      transparent);
+      opacity:0;
+      transition:0.4s;
+    }
+
+    .skill-card:hover::before{
+      opacity:1;
+    }
+
+    .skill-card:hover{
+      transform:translateY(-10px) scale(1.03);
+      box-shadow:0 0 25px #00eaff;
+      border-color:#00eaff;
+    }
+
+    .skill-card i{
+      font-size:45px;
+      color:#00eaff;
+      margin-bottom:18px;
+      text-shadow:0 0 18px #00eaff;
+    }
+
+    .skill-card h2{
+      font-size:26px;
+      font-weight:500;
+      color:white;
+    }
+
+    .mini-line{
+      width:60px;
+      height:4px;
+      background:#00eaff;
+      margin-top:18px;
+      border-radius:20px;
+      box-shadow:0 0 10px #00eaff;
+    }
+
+    /* PROFICIENCY */
+
+    .proficiency-box{
+      width:100%;
+      background:rgba(10,20,40,0.45);
+      border-radius:35px;
+      padding:45px;
+      border:1px solid rgba(0,234,255,0.25);
+      box-shadow:0 0 30px rgba(0,234,255,0.12);
+      margin-bottom:60px;
+    }
+
+    .proficiency-title{
+      text-align:center;
+      color: white;
+      font-size:35px;
+      margin-bottom:45px;
+      font-weight:bold;
+      text-shadow:0 0 12px #00eaff;
+    }
+
+    .skill{
+      margin-bottom:35px;
+    }
+
+    .skill-info{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      margin-bottom:14px;
+      font-size:22px;
+      color: white;
+    }
+
+    .skill-left{
+      display:flex;
+      align-items:center;
+      gap:18px;
+    }
+
+    .skill-left i{
+      font-size:28px;
+      color:#00eaff;
+    }
+
+    .percent{
+      color:#00eaff;
+      font-weight:bold;
+      text-shadow:0 0 10px #00eaff;
+    }
+
+    .progress-bar{
+      width:100%;
+      height:18px;
+      background:rgba(255,255,255,0.12);
+      border-radius:20px;
+      overflow:hidden;
+      position:relative;
+    }
+
+    .progress{
+      height:100%;
+      border-radius:20px;
+      background:linear-gradient(
+      90deg,
+      #18e0ff,
+      #2196ff);
+      position:relative;
+      box-shadow:0 0 18px #00eaff;
+    }
+
+    .progress::after{
+      content:'';
+      position:absolute;
+      right:0;
+      top:50%;
+      transform:translateY(-50%);
+      width:18px;
+      height:18px;
+      border-radius:50%;
+      background:#00eaff;
+      box-shadow:0 0 20px #00eaff;
+    }
+
+    .html{
+      width:90%;
+    }
+
+    .css{
+      width:82%;
+    }
+
+    .js{
+      width:70%;
+    }
+
+    .python{
+      width:85%;
+    }
+
+    .mysql{
+      width:75%;
+    }
+
+    /* RESPONSIVE */
+
+    @media(max-width:1100px){
+
+      .navbar{
+        flex-direction:column;
+        gap:20px;
+      }
+
+      .nav-links{
+        flex-wrap:wrap;
+        justify-content:center;
+      }
+
+      .title{
+        font-size:50px;
+      }
+
+      .proficiency-title{
+        font-size:40px;
+      }
+
+    }
+
+    @media(max-width:768px){
+
+      .title{
+        font-size:40px;
+      }
+
+      .skill-card{
+        width:150px;
+        height:170px;
+      }
+
+      .skill-card h2{
+        font-size:24px;
+      }
+
+      .skill-info{
+        font-size:22px;
+      }
+
+    }
